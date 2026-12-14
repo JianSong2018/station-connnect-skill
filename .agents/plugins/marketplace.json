@@ -1,0 +1,20 @@
+{
+  "name": "station-connnect-skill",
+  "interface": {
+    "displayName": "station-connnect-skill"
+  },
+  "plugins": [
+    {
+      "name": "station-connnect-skill",
+      "source": {
+        "source": "local",
+        "path": "./plugins/station-connnect-skill"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

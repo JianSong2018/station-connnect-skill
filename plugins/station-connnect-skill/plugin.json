@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "station-connnect-skill",
+  "version": "2.0.0",
+  "description": "Set up SSH on Windows and connect to an authorized lab workstation.",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/station-connnect-skill/SKILL.md",
+      "interface": {
+        "displayName": "station-connnect-skill",
+        "shortDescription": "引导连接实验室 Windows 工作站",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "引导我连接实验室 Windows 工作站。"
+        ]
+      }
+    }
+  }
+}
